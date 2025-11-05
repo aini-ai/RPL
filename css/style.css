@@ -1,0 +1,22 @@
+/* style.css */
+
+/* Mengatur warna latar belakang seluruh halaman 
+  sesuai dengan desain UI di presentasi.
+*/
+body {
+  background-color: #f8f9fa;
+}
+
+/* Memberi batas lebar maksimum untuk kontainer form 
+  agar terlihat rapi di tengah.
+*/
+.form-container {
+  max-width: 600px;
+}
+
+/* Memberi batas lebar maksimum untuk kontainer tabel 
+  agar lebih lebar dari form, tapi tetap rapi.
+*/
+.table-container {
+  max-width: 900px;
+}
